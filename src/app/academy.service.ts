@@ -104,7 +104,7 @@ export class AcademyService {
       return;
     }
     const reg: Registration = {
-      code: `NN-${Math.floor(1000 + Math.random() * 9000)}`,
+      code: `AS-${Math.floor(1000 + Math.random() * 9000)}`,
       student: this.studentName().trim(),
       age: this.studentAge(),
       track: this.selectedTrack().name,

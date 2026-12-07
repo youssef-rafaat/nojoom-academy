@@ -19,7 +19,7 @@ import { SignupComponent } from './signup.component';
             <app-icon name="code" [size]="20" [weight]="2" />
           </span>
           <span class="leading-tight">
-            <span class="block text-base font-black text-slate-900 dark:text-white">أكاديمية نون</span>
+            <span class="block text-base font-black text-slate-900 dark:text-white">أكاديمية أول سطر</span>
             <span class="block text-[11px] font-semibold text-slate-400">تعليم البرمجة للأطفال</span>
           </span>
         </a>
@@ -161,7 +161,7 @@ import { SignupComponent } from './signup.component';
             <img src="img/present.jpg" alt="طالب بيعرض مشروعه" class="h-[320px] w-full rounded-3xl object-cover shadow-xl" />
           </div>
           <div class="order-1 lg:order-2">
-            <p class="text-sm font-bold text-ink-600 dark:text-ink-300">ليه نون</p>
+            <p class="text-sm font-bold text-ink-600 dark:text-ink-300">ليه أول سطر</p>
             <h2 class="mt-2 text-3xl font-black tracking-tight text-slate-900 dark:text-white sm:text-4xl">مش مجرد كورس فيديو</h2>
             <p class="mt-3 text-slate-600 dark:text-slate-300">بنشتغل مع مجموعات صغيرة، ومدرس بيفضل مع نفس المجموعة للمسار كله. كل حصة فيها تطبيق عملي، وكل أسبوع مشروع صغير.</p>
             <div class="mt-6 space-y-4">
@@ -245,7 +245,7 @@ import { SignupComponent } from './signup.component';
         <div class="md:col-span-2">
           <div class="flex items-center gap-2.5">
             <span class="grid h-10 w-10 place-items-center rounded-2xl bg-gradient-to-br from-ink-500 to-ink-700 text-white"><app-icon name="code" [size]="20" [weight]="2" /></span>
-            <span class="text-base font-black text-slate-900 dark:text-white">أكاديمية نون</span>
+            <span class="text-base font-black text-slate-900 dark:text-white">أكاديمية أول سطر</span>
           </div>
           <p class="mt-3 max-w-sm text-sm leading-relaxed text-slate-500 dark:text-slate-400">بنعلّم الأطفال والمراهقين البرمجة بطريقة عملية: مجموعات صغيرة، مشاريع حقيقية، ومتابعة مع ولي الأمر كل أسبوع.</p>
           <a href="https://wa.me/201234567890" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-2 rounded-xl border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-600 transition hover:border-ink-300 hover:text-ink-700 dark:border-white/10 dark:text-slate-300">
@@ -268,7 +268,7 @@ import { SignupComponent } from './signup.component';
         </div>
       </div>
       <div class="border-t border-slate-200/70 py-5 text-center text-xs text-slate-400 dark:border-white/10">
-        © ٢٠٢٦ أكاديمية نون · موقع تجريبي (Demo)
+        © ٢٠٢٦ أكاديمية أول سطر · موقع تجريبي (Demo)
       </div>
     </footer>
   `

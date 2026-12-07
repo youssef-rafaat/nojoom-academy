@@ -1,4 +1,4 @@
-# أكاديمية نون — Academy Signup Demo
+# أكاديمية أول سطر — Academy Signup Demo
 
 صفحة أكاديمية تعليم برمجة للأطفال + نظام تسجيل، مبنية بـ Angular 19 + Tailwind CSS.
 
