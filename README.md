@@ -1,20 +1,45 @@
-# أكاديمية نجوم — Academy Signup Demo
+# Nojoom Academy — أكاديمية نجوم
 
-صفحة أكاديمية تعليم برمجة للأطفال + نظام تسجيل، مبنية بـ Angular 19 + Tailwind CSS.
+Arabic (RTL) marketing and enrollment site for a kids coding academy. Built as a single-page Angular 19 app with Tailwind CSS.
 
-## المميزات
-- ٤ مسارات تعليمية بأعمار ومدد وأسعار، واختيار المسار بيوصل مباشرة لفورم التسجيل
-- فورم تسجيل كامل بتحقق: اسم الطالب، السن، المسار، ولي الأمر، الموبايل، الموعد المفضل
-- تأكيد تسجيل برقم تسجيل وخطوات واضحة بعد التسجيل
-- ملخص تسجيل حي بيتغير مع اختيار المسار
-- أسئلة شائعة تفاعلية (Accordion)
-- وضع ليلي/نهاري، تصميم RTL متجاوب من ٣٢٠ بكسل
+**Live:** https://nojoom-academy.vercel.app
 
-## التشغيل
+## What it does
+
+- Four learning tracks with age ranges, duration and price; picking a track scrolls straight into the enrollment form with that track pre-selected.
+- Enrollment form with real validation: student name, age, track, guardian, mobile number and preferred time slot. The live summary updates as the form changes.
+- Confirmation screen with a generated registration number and clear next steps.
+- Interactive FAQ accordion.
+- Dark / light theme that respects the system preference and remembers the choice.
+- RTL layout, responsive from 320px up.
+
+## Stack
+
+| | |
+|---|---|
+| Framework | Angular 19 (standalone components, no NgModules) |
+| Styling | Tailwind CSS 3 with a custom theme (`tailwind.config.js`) |
+| Fonts | Cairo, loaded from Google Fonts |
+| Build | `@angular-devkit/build-angular:application` |
+| Deploy | Vercel (static) |
+
+## Run it locally
+
+```bash
 npm install
-npm start
+npm start          # http://localhost:4200
+npm run build      # production build to dist/browser
+```
 
-## النشر
-npm run build ثم ارفع محتوى dist/browser على Vercel
+## Project layout
 
-Live demo: https://academy-noon.vercel.app
+```
+src/app/app.component.ts      page shell: hero, tracks, FAQ, footer
+src/app/signup.component.ts   enrollment form, validation, confirmation
+src/app/academy.service.ts    tracks, time slots and signup state
+src/app/icon.component.ts     inline SVG icon set
+```
+
+## Notes
+
+The enrollment is a front-end demo: the registration number is generated in the browser and nothing is sent to a server. The guardian mobile field validates Egyptian mobile formats.
