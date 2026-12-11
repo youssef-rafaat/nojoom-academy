@@ -62,9 +62,9 @@ import { SignupComponent } from './signup.component';
                 احجز حصة تجريبية
                 <app-icon name="arrow" [size]="18" />
               </a>
-              <a href="tel:19999" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-bold text-slate-700 transition hover:border-ink-300 hover:text-ink-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">
+              <a href="tel:+201278004938" class="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3.5 text-sm font-bold text-slate-700 transition hover:border-ink-300 hover:text-ink-700 dark:border-white/10 dark:bg-white/5 dark:text-slate-200">
                 <app-icon name="phone" [size]="17" />
-                ١٩٩٩٩
+                ٠١٢٧٨٠٠٤٩٣٨
               </a>
             </div>
             <div class="mt-8 grid max-w-lg grid-cols-3 gap-4">
